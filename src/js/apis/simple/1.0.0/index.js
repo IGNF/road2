@@ -65,7 +65,7 @@ router.use(
   '/openapi',
   swaggerUi.serveFiles(null, {
     swaggerOptions: {
-      url: '/simple/1.0.0/openapi/swagger.json'
+      url: './swagger.json'
     }
   }),
   swaggerUi.setup(swaggerDocument)
